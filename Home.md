@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+Notes from any new tools, frameworks and products that I try out
