@@ -8,6 +8,8 @@
 		<property name="message" value="Hello World!" />
 </bean>`
 * Scope can be set for singleton to return only one instance of a bean all the time, Prototype always returns a new instance of the bean 
-
+* The BeanPostProcessor interface defines callback methods that can be implemented for instantiation logic, dependency-resolution logic etc. 
+* Bean inheritance can be defined in the Beans.xml file 
+* 
 
 
