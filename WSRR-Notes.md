@@ -16,3 +16,5 @@ WebSphere Registry and Repository provides the following key Capabilities:
 **Notifications**: WSRR can send notifications when a service or object changes. Notifications are configured in the Configuration Perspective
 
 **Reuse**: The web UI can be used to search for services that are available. These can be reused accordingly.
+
+> Version used: WSRR 7.0
