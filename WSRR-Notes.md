@@ -9,10 +9,10 @@ WebSphere Registry and Repository provides the following key Capabilities:
 
 **Impact Analysis**: Selecting "Include entities that depend on this entity" from the Impact Analysis tab will display the artifacts dependent on the selected service/object.
 
-**Governance**: WSRR comes with a default service lifecycle consisting of the following states: Created, Model, Assemble, Deploy, Manage and Retired. This lifecycle can be customized. All the lifecycle states can be governed through WSRR. Selecting "Make Governable" checkbox for a service, makes it governable. The state of the service from the lifecycle states mentioned above can be selected. The service can be transitioned from one state to another.
+**Governance**: WSRR comes with a default service lifecycle consisting of the following states: Created, Model, Assemble, Deploy, Manage and Retired. This lifecycle can be customized (in the Configuration Perspective). All the lifecycle states can be governed through WSRR. Selecting "Make Governable" checkbox for a service, makes it governable. The state of the service from the lifecycle states mentioned above can be selected. The service can be transitioned from one state to another. Governance policies are configured in the Configuration Perspective
 
 **Dynamic Lookups**: WSRR provides dynamic endpoints on service lookup
 
-**Notifications**: WSRR can send notifications when a service or object changes
+**Notifications**: WSRR can send notifications when a service or object changes. Notifications are configured in the Configuration Perspective
 
 **Reuse**: The web UI can be used to search for services that are available. These can be reused accordingly.
