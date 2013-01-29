@@ -1,4 +1,4 @@
-WebSphere Registry and Repository provides the following key Capabilities:
+WebSphere Registry and Repository comes enabled with a default profile called Governance Enablement Profile (GEP) that comes with lifecycle models, roles, governance policies etc that can be customized. The following are the key capabilities of WSRR:
 
 **Publishing**: Artifacts that can be published are WSDL, XML, XSD, WS-Policy, SCA modules, documents. Concept is a term to represent an object without a concrete representation. The published objects can be queried and retrieved using the web console or the Eclipse plug-in. 
 
