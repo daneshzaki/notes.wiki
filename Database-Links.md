@@ -1,2 +1,0 @@
-Database link is a pointer from one Oracle database server to another. It is defined in a data dictionary table. It is a one way link from one db to another. 
-It is useful where users/applications need to access another database without creating another user on the remote database.
