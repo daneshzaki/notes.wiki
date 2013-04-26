@@ -9,4 +9,5 @@ A manifest file can be created with an extension .appcache to store frequently a
 Storage options available in HTML5 are:
 * Local Storage: Data stored will exist until it has been cleared by the user
 * Session Storage: Data stored will exist only for that session
+* SQLite: Basic SQL statements can be used to create tables and perform CRUD operations using JavaScript 
 
