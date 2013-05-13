@@ -21,7 +21,7 @@ An Oracle CEP application consists of the following components:
 **Events**
 * Events are tuples i.e. records in database tables. Queries can be executed against them
 
-**Exchanging Data with External Sources**
+**Exchanging Data with External Sources**  
 Event data can be received and sent to 
 * Relational databases
 * Caches inside an EPN
