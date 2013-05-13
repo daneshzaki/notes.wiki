@@ -7,9 +7,9 @@ An Oracle CEP application consists of the following components:
 * Oracle CEP Visualizer is a like an admin console for the CEP server. It is by default available at localhost:9002/wlevs
 * The output of the HelloWorld example can be seen in Oracle CEP Visualizer under domain/server/services/consoleoutput
 
-****EPN Assembly File
+**EPN Assembly File**
 * EPN (Event Processor Network) Assembly File contains details of the events registered, adapters, processors, channels
 * The event repository inside the EPN Assembly File contains the types of events registered
 * Values can be set to properties in adapters by providing a tag such as the following:
-<wlevs:instance-property name="message" value="HelloWorld - random no:"/>
+`<wlevs:instance-property name="message" value="HelloWorld - random no:"/>`
 * 
