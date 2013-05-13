@@ -13,7 +13,7 @@ An Oracle CEP application consists of the following components:
 * Values can be set to properties in adapters by providing a tag such as the following:
 `<wlevs:instance-property name="message" value="HelloWorld - random no:"/>`
 
-**Configuration File**
+**Configuration Files**
 * Configuration Files contain the CQL queries that can be executed by Processors
 * Configuration Files can be changed at runtime
 
