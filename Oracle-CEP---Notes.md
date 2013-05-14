@@ -27,4 +27,4 @@ Event data can be received and sent to
 * Caches inside an EPN
 * JMS destinations
 * HTTP Pub-sub
-* Other external sources using custom adapters
+* Other external sources using custom adapters: for extracting records from Oracle NoSQL db, write a custom class using the Oracle NoSQL Java API (oracle.kv)
