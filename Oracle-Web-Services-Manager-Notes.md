@@ -1,7 +1,7 @@
 Oracle Web Services Manager provides a policy framework to manage and secure web services. It allows companies to 
-1. centrally define and store policies applied to the multiple web services using OEM and Mgmt Pack for SOA
-1. locally enforce security and management policies through configurable agents
-1. monitor runtime security events such as failed authentication or authorization
+* Centrally define and store policies applied to the multiple web services 
+* Enforce security and management policies through configurable agents
+* Monitor runtime security events such as failed authentication or authorization
 
 OWSM has the following security features:
 * Authentication
