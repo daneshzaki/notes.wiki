@@ -14,5 +14,5 @@
 * Dart - programming language with Java-like syntax and can be compiled into JavaScript
 * Smooks - JAXB like mapping from CSV, XML to Java objects - claims VETR capabilities
 * Swagger - RESTful - API spec and implementation 
-* Nodered -
-* Kafka - 
+* Nodered -Node.js based framework that enables Internet of Things visually (IBM-backed)
+* Kafka - Distributed pub-sub messaging for logging
